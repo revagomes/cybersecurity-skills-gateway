@@ -1,0 +1,5 @@
+{
+  "name": "cybersecurity-skills-gateway",
+  "description": "Gateway to 754 production-grade cybersecurity skills covering 26 domains: threat hunting, DFIR, malware analysis, cloud security, penetration testing, incident response, and more. Mapped to MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, and NIST AI RMF.",
+  "version": "1.0.0"
+}
